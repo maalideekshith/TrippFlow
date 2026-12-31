@@ -8,7 +8,7 @@ RUN npm ci
 
 COPY . .
 
-RUN npm run build
+RUN DIRECT_URL="postgresql://build:build@localhost:5432/build" npm run build
 
 EXPOSE 5000
 
